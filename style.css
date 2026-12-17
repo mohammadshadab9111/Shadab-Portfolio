@@ -14,3 +14,8 @@
 .cursor-glow.cursor-hover{width:240px;height:240px}
 .cursor-dot{width:7px;height:7px;border-radius:50%;background:#ff5962;box-shadow:0 0 15px rgba(237,48,59,.8)}
 @media (hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.cursor-glow,.cursor-dot{display:none}}
+
+
+/* Visitor Management System project links */
+.project-links { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 1.2rem; }
+.project-links .text-link { margin-top: 0; }
